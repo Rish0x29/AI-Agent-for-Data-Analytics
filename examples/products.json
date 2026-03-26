@@ -1,0 +1,57 @@
+[
+  {
+    "product_id": "P001",
+    "name": "Widget Pro",
+    "category": "Hardware",
+    "supplier": "AcmeCorp",
+    "unit_price": 29.99,
+    "unit_cost": 18.0,
+    "margin_pct": 40.0,
+    "reorder_level": 26,
+    "weight_kg": 2.28
+  },
+  {
+    "product_id": "P002",
+    "name": "DataSync",
+    "category": "Software",
+    "supplier": "TechBase",
+    "unit_price": 49.99,
+    "unit_cost": 30.0,
+    "margin_pct": 40.0,
+    "reorder_level": 43,
+    "weight_kg": 3.25
+  },
+  {
+    "product_id": "P003",
+    "name": "CloudKit",
+    "category": "Cloud",
+    "supplier": "SkyVault",
+    "unit_price": 99.99,
+    "unit_cost": 60.0,
+    "margin_pct": 40.0,
+    "reorder_level": 73,
+    "weight_kg": 2.41
+  },
+  {
+    "product_id": "P004",
+    "name": "MicroModule",
+    "category": "Hardware",
+    "supplier": "AcmeCorp",
+    "unit_price": 14.99,
+    "unit_cost": 8.0,
+    "margin_pct": 46.6,
+    "reorder_level": 29,
+    "weight_kg": 2.29
+  },
+  {
+    "product_id": "P005",
+    "name": "HyperLink Pro",
+    "category": "Software",
+    "supplier": "TechBase",
+    "unit_price": 79.99,
+    "unit_cost": 50.0,
+    "margin_pct": 37.5,
+    "reorder_level": 66,
+    "weight_kg": 2.7
+  }
+]
